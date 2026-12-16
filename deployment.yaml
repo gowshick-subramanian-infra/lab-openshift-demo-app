@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  creationTimestamp: null
+  labels:
+    app: j2c-app
+  name: j2c-app
+  namespace: j2c-app-gowshicks
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: j2c-app
+  strategy: {}
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        app: j2c-app
+    spec:
+      containers:
+      - image: docker.io/saibabu/my-demo-app:v2.0.0
+        name: my-demo-app
+        resources: {}
+status: {}
